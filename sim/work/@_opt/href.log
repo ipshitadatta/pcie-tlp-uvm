@@ -1,0 +1,17 @@
+BEGIN 3:tlp_if:fast__2:work
+    tlp_ready :  1:tb_top:fast:work
+    credit_ok_p :  1:tb_top:fast:work
+    credit_ok_cpl :  1:tb_top:fast:work
+    rst_n :  1:tb_top:fast:work
+    tlp_data :  1:tb_top:fast:work
+    pkt_header :  1:tb_top:fast:work
+    pkt_valid :  1:tb_top:fast:work
+    credit_ok_np :  1:tb_top:fast:work
+    tlp_valid :  1:tb_top:fast:work
+END 
+BEGIN 3:tlp_if:fast__1:work
+    pkt_header :  1:tlp_tb_pkg:fast:work
+    rst_n :  1:tlp_tb_pkg:fast:work
+    clk :  1:tlp_tb_pkg:fast:work
+    pkt_valid :  1:tlp_tb_pkg:fast:work
+END 

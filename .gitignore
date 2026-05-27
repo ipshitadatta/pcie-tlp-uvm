@@ -1,0 +1,10 @@
+sim/work/
+sim/regress_logs/
+sim/transcript
+sim/*.log
+tb/tlp_driver.sv
+tb/tlp_seq_item.sv
+tb/tlp_sequence_lib.sv
+tb/tlp_sequencer.sv
+*.wlf
+*.ucdb
